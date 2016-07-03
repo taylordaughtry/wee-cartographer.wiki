@@ -1,5 +1,7 @@
+## Installation
+
 Download the `master` branch of this repo and rename the extracted folder to
-`cartographer`. Place that in your `/source/js/modules/` folder, then do a
+`cartographer`. Place that in your `/source/js/modules/` folder, then do a 
 `wee run` to rebuild your code and include Cartographer in your JS.
 
 Go to [Mapbox](https://www.mapbox.com/studio/) and grab your Access Token. Then,
@@ -7,7 +9,7 @@ using the 'Classic' projects, create a new 'Mapbox Editor' project, build the
 style needed for your map, and grab the project ID. From there, you're all ready
 to boot up Cartographer.
 
-## Initalizing Cartographer
+## Initializing Cartographer
 
 To initialize a map, Cartographer needs a few things: your Mapbox connection
 information, the `data-ref` of your div where it'll be creating the map, and the
@@ -25,6 +27,8 @@ Wee.Cartographer.init({
 	projectId: 'myProjectId'
 });
 ```
+
+### Options
 
 And here's a rundown of the options:
 
