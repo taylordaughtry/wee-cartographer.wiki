@@ -1,5 +1,3 @@
-## Installation
-
 Download the `master` branch of this repo and rename the extracted folder to
 `cartographer`. Place that in your `/source/js/modules/` folder, then do a 
 `wee run` to rebuild your code and include Cartographer in your JS.
