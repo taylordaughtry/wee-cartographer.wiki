@@ -46,8 +46,8 @@ Wee.data.request({
                 longCoordinate = el.location.coordinates[0];
 
             Wee.Cartographer.addMarker({
-                x: latCoordinate,
-                y: longCoordinate,
+                lat: latCoordinate,
+                long: longCoordinate,
                 id: i,
                 popup: {
                     content: el.address
