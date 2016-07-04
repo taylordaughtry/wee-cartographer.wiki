@@ -1,6 +1,6 @@
 In my experience, it's easier to learn something by using it in a simple example, so let's find some data and create a simple use case:
 
-[Open Data Nashville](https://data.nashville.gov) publishes a *ton* of open data about the Nashville area. Let's say we're interested in the location of tornado sirens in the local area. That data is actually available in `JSON` format [here](https://data.nashville.gov/resource/di5y-5nii.json). Let's grab that data with `Wee.data.request()':
+[Open Data Nashville](https://data.nashville.gov) publishes a *ton* of open data about the Nashville area. Let's say we're interested in the location of tornado sirens in the local area. That data is actually available in `JSON` format [here](https://data.nashville.gov/resource/di5y-5nii.json). Let's grab that data with `Wee.data.request()`:
 
 ```javascript
 Wee.data.request({
