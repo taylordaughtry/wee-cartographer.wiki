@@ -1,5 +1,5 @@
 Markers are at the core of web maps. They're the simplest `feature` you can
-get&mdash;an `x,y` value for a point&mdash;but they're used everyday
+get&mdash;an `lat,long` value for a point&mdash;but they're used everyday
 in maps across the web, and have immense usefulness in visualizing data and
 locations.
 
@@ -7,8 +7,8 @@ Here's how you create a marker with Cartographer:
 
 ```javascript
 var point = {
-	x: 35.92,
-	y: -86.87,
+	lat: 35.92,
+	long: -86.87,
 	options: {
 		title: 'Marker Title',
 		opacity: 0.7,
@@ -32,8 +32,8 @@ And here are the options:
 
 | Option        | Type           | Required | Explanation  |
 |:-------------:|:-------------:|:---:| -----|
-| x      | *int* | yes | The *x* coordinate of the marker. |
-| y      | *int* | yes | The *y* coordinate of the marker. |
+| lat      | *int* | yes | The *lat* coordinate of the marker. |
+| long      | *int* | yes | The *long* coordinate of the marker. |
 | options      | *object* | no | Any options available [here](http://leafletjs.com/reference.html#marker-options). |
 | popup      | *object* | no | Create a popup for this marker. Takes any options available [here](http://leafletjs.com/reference.html#popup-options). |
 
