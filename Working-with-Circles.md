@@ -16,7 +16,7 @@ This creates a circle at `(35.92, -86.87)` with a radius of 1,609 meters, or one
 
 | Option        | Type           | Required | Explanation  |
 |:-------------:|:-------------:|:---:| -----|
-| centerPoint | *array* | yes | An array containing the `x` and `y` value for your centerPoint |
+| centerPoint | *array* | yes | An array containing the `lat` and `long` value for your centerPoint |
 | radius | *int* | yes | The radius of the circle in meters |
 | id | *string* | no | An identifier to select this circle in other methods |
 
