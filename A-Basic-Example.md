@@ -17,12 +17,12 @@ The response will include information on the siren location, like the address, Z
 
 ```javascript
 $(response).each(function(el, i) {
-	var xCoordinate = el.location.coordinates[1],
-		yCoordinate = el.location.coordinates[0];
+	var latCoordinate = el.location.coordinates[1],
+		longCoordinate = el.location.coordinates[0];
 
 	Wee.Cartographer.addMarker({
-		x: xCoordinate,
-		y: yCoordinate,
+		lat: latCoordinate,
+		long: longCoordinate,
 		id: i,
 		popup: {
 			content: el.address
@@ -42,12 +42,12 @@ Wee.data.request({
     json: true,
     success: function(response) {
         $(response).each(function(el, i) {
-            var xCoordinate = el.location.coordinates[1],
-                yCoordinate = el.location.coordinates[0];
+            var latCoordinate = el.location.coordinates[1],
+                longCoordinate = el.location.coordinates[0];
 
             Wee.Cartographer.addMarker({
-                x: xCoordinate,
-                y: yCoordinate,
+                x: latCoordinate,
+                y: longCoordinate,
                 id: i,
                 popup: {
                     content: el.address
@@ -55,7 +55,7 @@ Wee.data.request({
             });
 
             Wee.Cartographer.addCircle({
-                centerPoint: [xCoordinate, yCoordinate],
+                centerPoint: [latCoordinate, longCoordinate],
                 radius: 675
             });
         });
