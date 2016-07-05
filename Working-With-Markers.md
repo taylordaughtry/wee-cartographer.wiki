@@ -3,7 +3,16 @@ get&mdash;an `lat,long` value for a point&mdash;but they're used everyday
 in maps across the web, and have immense usefulness in visualizing data and
 locations.
 
-Here's how you create a marker with Cartographer:
+Here's the bare minimum you need to create a marker with Cartographer:
+
+```javascript
+Wee.Cartographer.addMarker({
+    lat: 35.92,
+    long: -86.87
+});
+```
+
+If you're looking for a little more advanced usage with markers, here's a marker with various options and a popup:
 
 ```javascript
 var point = {
