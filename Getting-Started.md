@@ -21,7 +21,7 @@ Wee.Cartographer.init({
 	startPoint: [35.92, -86.87],
 	startZoom: 13,
 	ref: 'map',
-	accessToken: 'myAccessToken'
+	accessToken: 'myAccessToken',
 	projectId: 'myProjectId'
 });
 ```
